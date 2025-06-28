@@ -1,0 +1,6 @@
+smbus2
+adafruit-circuitpython-motorkit
+
+python-lichess
+python-chess
+berserk
